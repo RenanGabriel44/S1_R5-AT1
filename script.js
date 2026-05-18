@@ -1,14 +1,14 @@
-let menu = true;
-let funcao = 0;
+let menu = true; // Variável que torna o menu true para o switch;
+let funcao = 0; // Variável que guarda a função;
 
-while (menu == true) {
-funcao = Number(prompt(`[1] - Inserir produto
+while (menu == true) { // Loop para continuar menu até o usuário escolher sair;
+  funcao = Number(prompt(`[1] - Inserir produto 
 [2] - Listar produtos
 [3] - Sair
-`));
-  switch (funcao) {
+`)); // Alerta que você lista as funcionalidades disponíveis;
+  switch (funcao) { // Switch com a resposta de cada escolha;
     case 1:
-      alert("Você escolheu iserir um produto.")
+      alert("Você escolheu inserir um produto.")
       funcao = 0;
       break;
     case 2:
