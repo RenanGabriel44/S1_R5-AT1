@@ -1,12 +1,11 @@
-let soma = 0; // Variável da soma total;
-let equacoes = " "; // Variável para as equações da soma;
+let equacoes = " "; 
+let num = Number(prompt("Insira o número desejado:"));
+let multiplicacao;
 
+for (let i = 1; i <= 10; i++) {
 
-for (let i = 1; i <= 10; i++) { // Loop para soma de 0 à 10;
-
-  soma += i; // Soma dos número;
-  equacoes += `${soma - i} + ${i} = ${soma}.    `; // Tira da soma cada número do i, depois adiciona o valor de i para montar a equação;
-  
+  multiplicacao = num * i; 
+  equacoes += `${num} * ${i} = ${multiplicacao}.    `; 
 }
 
-alert(`O resultado final da soma dos números de 0 à 10 é de: ${soma}. Enquanto a soma por etapas é: ${equacoes}`); // alerta que mostra todo o resultado final;
+alert(equacoes)
