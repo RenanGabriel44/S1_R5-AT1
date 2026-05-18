@@ -1,26 +1,19 @@
-let menu = true; // Variável que torna o menu true para o switch;
-let funcao = 0; // Variável que guarda a função;
+let total = 0;
+let num;
+let soma = 0;
+let media;
 
-while (menu == true) { // Loop para continuar menu até o usuário escolher sair;
-  funcao = Number(prompt(`[1] - Inserir produto 
-[2] - Listar produtos
-[3] - Sair
-`)); // Alerta que você lista as funcionalidades disponíveis;
-  switch (funcao) { // Switch com a resposta de cada escolha;
-    case 1:
-      alert("Você escolheu inserir um produto.")
-      funcao = 0;
-      break;
-    case 2:
-      alert("Você escolheu listar produtos.")
-      funcao = 0;
-      break;
-    case 3:
-      menu = false;
-      break;
-
-    default:
-      alert("Você não escolheu uma opção válida.")
-      break;
+do {
+  num = Number(prompt("Digite os números de desejados (use o 0 para encerrar):"))
+  while (isNaN(num)) {
+    alert("Opção inválida!")
   }
-}
+  soma += num;
+  if (num != 0) {
+    total = total + 1;
+  }
+} while (num != 0);
+
+media = soma / total;
+
+alert(`A quantidade total de números desejados foi de: ${total}. A soma dos números desejados foi de: ${soma}. A média dos números desejados foi de: ${media}. `)
